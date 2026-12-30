@@ -8,7 +8,6 @@
 
 **[⬇ Download UmrahGuide.apk](https://github.com/jalalg75/umrah-guide/releases/latest/download/UmrahGuide.apk)** (about 10 MB)
 
-> **Coming very soon:** the download file is being placed here. If the button does not start yet, check again shortly — the address stays the same.
 
 Easy download page (type this in your phone browser — jalalg75 dot github dot io slash umrah-guide):
 
